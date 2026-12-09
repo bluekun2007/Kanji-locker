@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o KanjiGate.zip
+      - run: unzip -o KanjiGate (1).zip
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - name: Accept licenses
@@ -15,5 +15,5 @@ jobs:
       - run: cd KanjiGate && gradle assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          name: KanjiGate-apk
+          name: KanjiGate1.0.1-apk
           path: KanjiGate/app/build/outputs/apk/debug/app-debug.apk
